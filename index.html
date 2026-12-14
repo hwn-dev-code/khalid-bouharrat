@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khalid Bouharrat — Pâtisserie Artisanale à Tanger | خالد بوحرات</title>
+  <meta name="description" content="Tiramisu, Trompe-l'œil, Remontada et Cheesecakes artisanaux à Tanger par Khalid Bouharrat. Commandez directement sur WhatsApp.">
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Tajawal (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF6F0;
+      --surface: #FFFFFF;
+      --dark: #1C140E;
+      --dark-soft: #2D2118;
+      --gold: #C6933A;
+      --gold-light: #E2BA6B;
+      --text: #2A2018;
+      --muted: #756556;
+      --border: #EAE0D2;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* Arabic Translation Utility */
+    .ar {
+      display: block;
+      font-family: 'Tajawal', sans-serif;
+      direction: rtl;
+      font-weight: 500;
+      font-size: 0.82em;
+      line-height: 1.4;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    .ar-gold {
+      color: var(--gold);
+      opacity: 1;
+    }
+
+    .ar-light {
+      color: var(--gold-light);
+      opacity: 0.95;
+    }
+
+    /* Sticky Frosted-Glass Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 246, 240, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--dark);
+      text-decoration: none;
+      letter-spacing: 0.4px;
+      line-height: 1.1;
+    }
+
+    .brand span.gold {
+      color: var(--gold);
+    }
+
+    .brand .ar {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
+      text-align: left;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-align: center;
+      line-height: 1.15;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a .ar {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:hover .ar {
+      color: var(--gold);
+    }
+
+    .btn-nav {
+      background: var(--dark);
+      color: #fff !important;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem !important;
+      font-weight: 600 !important;
+      transition: background 0.2s ease;
+    }
+
+    .btn-nav .ar {
+      color: var(--gold-light) !important;
+      font-size: 0.72rem;
+    }
+
+    .btn-nav:hover {
+      background: var(--gold);
+    }
+
+    .btn-nav:hover .ar {
+      color: #fff !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      width: 100%;
+      min-height: 78vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      overflow: hidden;
+      background: var(--dark);
+    }
+
+    .hero video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.52;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(28, 20, 14, 0.4) 0%, rgba(28, 20, 14, 0.88) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 740px;
+      padding: 48px 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 1px solid rgba(226, 186, 107, 0.55);
+      border-radius: 999px;
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      background: rgba(28, 20, 14, 0.5);
+    }
+
+    .badge .ar {
+      letter-spacing: 0;
+      text-transform: none;
+      font-size: 0.88rem;
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 6vw, 4.1rem);
+      line-height: 1.08;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .hero h1 .ar {
+      font-size: clamp(1.35rem, 3.5vw, 2.1rem);
+      color: var(--gold-light);
+      font-weight: 700;
+      margin-top: 8px;
+    }
+
+    .hero p {
+      color: #EADFD2;
+      font-size: 1rem;
+      margin-bottom: 28px;
+      max-width: 580px;
+      margin-inline: auto;
+    }
+
+    .hero p .ar {
+      color: #D7C8B8;
+      font-size: 0.94rem;
+      margin-top: 6px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 26px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      line-height: 1.2;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .btn .ar {
+      font-size: 0.8rem;
+      opacity: 0.95;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #fff;
+    }
+
+    .btn-gold:hover {
+      background: #B07F2C;
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Main Sections */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 64px 20px;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .eyebrow .ar {
+      letter-spacing: 0;
+      text-transform: none;
+      font-size: 0.88rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      color: var(--dark);
+      margin-bottom: 10px;
+      line-height: 1.1;
+    }
+
+    .section-head h2 .ar {
+      font-size: clamp(1.2rem, 2.6vw, 1.65rem);
+      color: var(--gold);
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      max-width: 540px;
+      margin: 0 auto;
+      font-size: 0.94rem;
+    }
+
+    /* Category Filters */
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 9px 20px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn .ar {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--dark);
+      color: #fff;
+      border-color: var(--dark);
+    }
+
+    .filter-btn.active .ar,
+    .filter-btn:hover .ar {
+      color: var(--gold-light);
+    }
+
+    /* Product Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(28, 20, 14, 0.08);
+    }
+
+    .card-img-wrap {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: #EFE7DC;
+      overflow: hidden;
+    }
+
+    .card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .price-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(28, 20, 14, 0.9);
+      color: var(--gold-light);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-align: center;
+      line-height: 1.15;
+    }
+
+    .price-tag .ar {
+      font-size: 0.74rem;
+      color: #fff;
+    }
+
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-cat {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .card-cat .ar {
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: 0.8rem;
+      text-align: left;
+    }
+
+    .card-body h3 {
+      font-size: 1.55rem;
+      color: var(--dark);
+      margin-bottom: 8px;
+      line-height: 1.15;
+    }
+
+    .card-body h3 .ar {
+      font-size: 1.05rem;
+      color: var(--gold);
+      font-weight: 700;
+      text-align: left;
+    }
+
+    .card-body p {
+      font-size: 0.87rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+      flex: 1;
+    }
+
+    .card-body p .ar {
+      font-size: 0.85rem;
+      color: var(--text);
+      margin-top: 6px;
+      text-align: left;
+    }
+
+    .add-btn {
+      width: 100%;
+      background: var(--dark);
+      color: #fff;
+      border: none;
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.9rem;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .add-btn .ar {
+      font-size: 0.82rem;
+      color: var(--gold-light);
+    }
+
+    .add-btn:hover {
+      background: var(--gold);
+    }
+
+    .add-btn:hover .ar {
+      color: #fff;
+    }
+
+    .add-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* Locations Section */
+    .locations-box {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 22px;
+      padding: 46px 26px;
+      text-align: center;
+    }
+
+    .locations-box h2 {
+      color: #fff;
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      margin-bottom: 12px;
+      line-height: 1.15;
+    }
+
+    .locations-box h2 .ar {
+      font-size: clamp(1.25rem, 2.8vw, 1.65rem);
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .locations-box p {
+      color: #D7C8B8;
+      max-width: 560px;
+      margin: 0 auto 28px;
+      font-size: 0.94rem;
+    }
+
+    .locations-box p .ar {
+      color: #EADFD2;
+      margin-top: 6px;
+    }
+
+    .spots {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .spot {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(226, 186, 107, 0.4);
+      color: #FAF6F0;
+      padding: 10px 20px;
+      border-radius: 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .spot .ar {
+      font-size: 0.82rem;
+      color: var(--gold-light);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 20px 110px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .socials a {
+      color: var(--dark);
+      font-weight: 600;
+      text-decoration: none;
+      padding: 10px 20px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      line-height: 1.25;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .socials a .ar {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .socials a:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* Floating Cart Bar */
+    .cart-bar {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 540px);
+      background: var(--dark);
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 999px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 12px 32px rgba(28, 20, 14, 0.38);
+      border: 1px solid rgba(226, 186, 107, 0.35);
+      z-index: 90;
+      cursor: pointer;
+    }
+
+    .cart-bar.show {
+      display: flex;
+    }
+
+    .cart-count {
+      background: var(--gold);
+      color: #fff;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .cart-bar-label {
+      font-weight: 600;
+      font-size: 0.9rem;
+      line-height: 1.15;
+    }
+
+    .cart-bar-label .ar {
+      font-size: 0.78rem;
+      color: var(--gold-light);
+      text-align: left;
+    }
+
+    /* Cart Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 20, 14, 0.68);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--bg);
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 22px 22px 0 0;
+      padding: 22px 20px 26px;
+    }
+
+    @media (min-width: 600px) {
+      .modal-backdrop {
+        align-items: center;
+      }
+      .modal {
+        border-radius: 22px;
+      }
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-head h3 {
+      font-size: 1.7rem;
+      line-height: 1.1;
+      color: var(--dark);
+    }
+
+    .modal-head h3 .ar {
+      font-size: 1rem;
+      color: var(--gold);
+      font-weight: 700;
+      text-align: left;
+    }
+
+    .close-btn {
+      background: none;
+      border: none;
+      font-size: 1.8rem;
+      line-height: 1;
+      cursor: pointer;
+      color: var(--dark);
+      padding: 2px 8px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      gap: 10px;
+    }
+
+    .cart-item-title {
+      font-weight: 700;
+      color: var(--dark);
+      font-size: 0.95rem;
+    }
+
+    .cart-item-title .ar {
+      font-size: 0.82rem;
+      color: var(--gold);
+      text-align: left;
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .qty-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      color: var(--dark);
+    }
+
+    .qty-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .field {
+      margin-top: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--dark);
+    }
+
+    .field label .ar {
+      display: inline;
+      margin-right: 4px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .field select,
+    .field input {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 0.92rem;
+      color: var(--dark);
+    }
+
+    /* Live WhatsApp Message Preview Box */
+    .wa-preview-box {
+      margin-top: 16px;
+      background: #E7F8EE;
+      border: 1px solid #B7E8CA;
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .wa-preview-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #166534;
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .wa-preview-title .ar {
+      display: inline;
+      font-size: 0.8rem;
+      color: #166534;
+      margin: 0;
+    }
+
+    .wa-preview-text {
+      font-family: 'Plus Jakarta Sans', 'Tajawal', sans-serif;
+      font-size: 0.82rem;
+      color: #1C140E;
+      white-space: pre-wrap;
+      line-height: 1.45;
+      background: rgba(255, 255, 255, 0.75);
+      padding: 10px;
+      border-radius: 8px;
+      max-height: 140px;
+      overflow-y: auto;
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 16px 0;
+      color: var(--dark);
+    }
+
+    .total-row .ar {
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: left;
+    }
+
+    .wa-submit {
+      width: 100%;
+      background: #25D366;
+      color: #fff;
+      padding: 13px 16px;
+      border: none;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.98rem;
+      line-height: 1.25;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .wa-submit .ar {
+      font-size: 0.88rem;
+      color: #fff;
+      opacity: 1;
+    }
+
+    .wa-submit:hover {
+      background: #1EB956;
+    }
+
+    .wa-submit:active {
+      transform: scale(0.98);
+    }
+
+    @media (max-width: 640px) {
+      .nav-links a:not(.btn-nav) {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="nav">
+      <a href="#" class="brand">
+        Khalid <span class="gold">Bouharrat</span>
+        <span class="ar">خالد بوحرات</span>
+      </a>
+      <div class="nav-links">
+        <a href="#menu">
+          La Carte
+          <span class="ar">القائمة</span>
+        </a>
+        <a href="#lieux">
+          Où nous trouver
+          <span class="ar">أماكن التواجد</span>
+        </a>
+        <a href="https://wa.me/212719604023" target="_blank" rel="noopener noreferrer" class="btn-nav">
+          WhatsApp
+          <span class="ar">واتساب</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <video autoplay muted loop playsinline preload="metadata" poster="https://raw.githubusercontent.com/hwn-dev-code/khalid-bouharrat/main/kisan%20tiramissu%2020dh.webp">
+      <source src="vd%20dyal%20site%20web.mp4" type="video/mp4">
+      <source src="https://raw.githubusercontent.com/hwn-dev-code/khalid-bouharrat/main/vd%20dyal%20site%20web.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="badge">
+        Pâtisserie Artisanale • Tanger
+        <span class="ar">حلويات منزلية تقليدية • طنجة</span>
+      </span>
+      <h1>
+        L'Art de la Douceur à Tanger
+        <span class="ar">فن الحلويات الراقية في طنجة</span>
+      </h1>
+      <p>
+        Tiramisu crémeux, Trompe-l'œil réalistes, Remontada et Cheesecakes faits maison. Retrouvez-nous sur la corniche ou commandez sur WhatsApp.
+        <span class="ar">تيراميسو كريمي، حلوى الفواكه، ريمونتادا وتشيز كيك محضر منزلياً. تجدوننا في أجمل أماكن طنجة أو اطلبوا مباشرة عبر الواتساب.</span>
+      </p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-gold">
+          Voir le Menu
+          <span class="ar">تصفح القائمة</span>
+        </a>
+        <a href="https://wa.me/212719604023?text=Salam%20Khalid%2C%20bghit%20ncommandi%20mn%203andek" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          Commander sur WhatsApp
+          <span class="ar">أطلب عبر الواتساب</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="container">
+    <div class="section-head">
+      <div class="eyebrow">
+        Fait Maison Chaque Jour
+        <span class="ar">تحضير منزلي طازج كل يوم</span>
+      </div>
+      <h2>
+        Notre Collection
+        <span class="ar">تشكيلتنا المميزة</span>
+      </h2>
+      <p>
+        Choisissez vos desserts préférés et envoyez votre commande en un clic.
+        <span class="ar">اختر حلوياتك المفضلة وأرسل طلبك بضغطة زر واحدة.</span>
+      </p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterMenu('all', this)">
+        Tout
+        <span class="ar">الكل</span>
+      </button>
+      <button class="filter-btn" onclick="filterMenu('individuel', this)">
+        Desserts Individuels
+        <span class="ar">حلويات فردية</span>
+      </button>
+      <button class="filter-btn" onclick="filterMenu('cheesecake', this)">
+        Cheesecakes Entiers
+        <span class="ar">تشيز كيك كامل</span>
+      </button>
+    </div>
+
+    <div class="grid" id="product-grid"></div>
+  </section>
+
+  <!-- Locations Section -->
+  <section id="lieux" class="container" style="padding-top: 16px;">
+    <div class="locations-box">
+      <div class="eyebrow" style="color: var(--gold-light); margin-bottom: 8px;">
+        Tanger
+        <span class="ar" style="color: #fff;">طنجة</span>
+      </div>
+      <h2>
+        Où Nous Trouver ?
+        <span class="ar">أين تجدوننا؟</span>
+      </h2>
+      <p>
+        Nous sommes présents quotidiennement dans les plus beaux spots de Tanger. Contactez-nous sur WhatsApp pour connaître notre position exacte en direct.
+        <span class="ar">نتواجد يومياً في أجمل مناطق طنجة. تواصلوا معنا عبر الواتساب لمعرفة موقعنا الدقيق مباشرة.</span>
+      </p>
+      <div class="spots">
+        <span class="spot">📍 Villa Harris <span class="ar">فيلا هاريس</span></span>
+        <span class="spot">📍 Plage Ghandouri <span class="ar">شاطئ الغندوري</span></span>
+        <span class="spot">📍 Bab Bhar / Kasbah <span class="ar">باب البحر / القصبة</span></span>
+        <span class="spot">📍 Marshan <span class="ar">مرشان</span></span>
+        <span class="spot">📍 Café Hafa <span class="ar">مقهى الحافة</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="socials">
+      <a href="https://wa.me/212719604023" target="_blank" rel="noopener noreferrer">
+        WhatsApp : 07 19 60 40 23
+        <span class="ar">واتساب : 07 19 60 40 23</span>
+      </a>
+      <a href="https://instagram.com/khalid.bouharrat" target="_blank" rel="noopener noreferrer">
+        Instagram : @khalid.bouharrat
+        <span class="ar">إنستغرام : khalid.bouharrat@</span>
+      </a>
+    </div>
+    <p>
+      © 2026 Khalid Bouharrat — Pâtisserie Artisanale, Tanger.
+      <span class="ar">© 2026 خالد بوحرات — حلويات منزلية تقليدية، طنجة.</span>
+    </p>
+  </footer>
+
+  <!-- Floating Cart Bar -->
+  <div class="cart-bar" id="cart-bar" onclick="openCart()" role="button" tabindex="0" aria-label="Voir ma commande">
+    <div style="display:flex; align-items:center; gap:12px;">
+      <span class="cart-count" id="cart-count">0</span>
+      <div class="cart-bar-label">
+        Voir ma commande
+        <span class="ar">عرض السلة والطلب</span>
+      </div>
+    </div>
+    <strong id="cart-total-bar" style="color:var(--gold-light); font-size:1rem;">0 DH</strong>
+  </div>
+
+  <!-- Cart Modal -->
+  <div class="modal-backdrop" id="cart-modal" onclick="if(event.target===this) closeCart()">
+    <div class="modal">
+      <div class="modal-head">
+        <h3>
+          Votre Panier
+          <span class="ar">سلة الطلبات</span>
+        </h3>
+        <button class="close-btn" onclick="closeCart()" aria-label="Fermer">&times;</button>
+      </div>
+
+      <!-- Selected Products List -->
+      <div id="cart-items"></div>
+
+      <!-- Optional Customer Name -->
+      <div class="field">
+        <label for="customer-name">Nom (optionnel) / <span class="ar">الاسم (اختياري)</span></label>
+        <input type="text" id="customer-name" placeholder="Votre nom / اسمك..." oninput="updateWhatsAppPreview()">
+      </div>
+
+      <!-- Optional Tangier Spot Selector -->
+      <div class="field">
+        <label for="spot-select">Lieu à Tanger (optionnel) / <span class="ar">المكان في طنجة (اختياري)</span></label>
+        <select id="spot-select" onchange="updateWhatsAppPreview()">
+          <option value="Non précisé">Choisir un spot / اختر المكان...</option>
+          <option value="Villa Harris (فيلا هاريس)">Villa Harris — فيلا هاريس</option>
+          <option value="Plage Ghandouri (شاطئ الغندوري)">Plage Ghandouri — شاطئ الغندوري</option>
+          <option value="Bab Bhar / Kasbah (باب البحر / القصبة)">Bab Bhar / Kasbah — باب البحر / القصبة</option>
+          <option value="Marshan (مرشان)">Marshan — مرشان</option>
+          <option value="Café Hafa (مقهى الحافة)">Café Hafa — مقهى الحافة</option>
+          <option value="Autre adresse à Tanger (عنوان آخر في طنجة)">Autre adresse à Tanger — عنوان آخر في طنجة</option>
+        </select>
+      </div>
+
+      <!-- Live Preview of Ready-Made WhatsApp Message -->
+      <div class="wa-preview-box" id="wa-preview-box">
+        <div class="wa-preview-title">
+          <span>Aperçu du message WhatsApp</span>
+          <span class="ar">معاينة رسالة الواتساب الجاهزة</span>
+        </div>
+        <div class="wa-preview-text" id="wa-preview-text"></div>
+      </div>
+
+      <!-- Total Row -->
+      <div class="total-row">
+        <div>
+          Total
+          <span class="ar">المجموع</span>
+        </div>
+        <span id="cart-total-modal">0 DH</span>
+      </div>
+
+      <!-- Prominent WhatsApp Submit Button -->
+      <button class="wa-submit" onclick="sendWhatsApp()">
+        Commander sur WhatsApp
+        <span class="ar">أطلب عبر الواتساب</span>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const RAW_BASE = "https://raw.githubusercontent.com/hwn-dev-code/khalid-bouharrat/main/";
+
+    // Product catalog matching exact GitHub repository filenames with bilingual labels
+    const products = [
+      {
+        id: 1,
+        nameFr: "Tiramisu",
+        nameAr: "تيراميسو",
+        price: 20,
+        category: "individuel",
+        catFr: "Individuel",
+        catAr: "تحلية فردية",
+        descFr: "Crème mascarpone onctueuse, biscuits imbibés au café et cacao riche.",
+        descAr: "كريمة ماسكاربوني ناعمة، بسكويت مشرب بالقهوة وكاكاو غني.",
+        img: "tiramisu%2020dh.jpeg"
+      },
+      {
+        id: 2,
+        nameFr: "Trompe-l'œil",
+        nameAr: "حلوى الفواكه",
+        price: 20,
+        category: "individuel",
+        catFr: "Individuel",
+        catAr: "تحلية فردية",
+        descFr: "Pâtisserie artisanale ultra-réaliste en forme de fruit, cœur fondant.",
+        descAr: "حلوى فنية على شكل فاكهة حقيقية بحشوة لذيذة وناعمة.",
+        img: "trompe%20loeil%2020dh.jpeg"
+      },
+      {
+        id: 3,
+        nameFr: "Remontada",
+        nameAr: "ريمونتادا",
+        price: 25,
+        category: "individuel",
+        catFr: "Individuel",
+        catAr: "تحلية فردية",
+        descFr: "Mousse chocolat noir veloutée, praliné noisette, caramel et croustillant.",
+        descAr: "موس الشوكولاتة الداكنة، براليني البندق، كراميل وطبقة مقرمشة.",
+        img: "romntad%2025dh.jpeg"
+      },
+      {
+        id: 4,
+        nameFr: "Cheesecake Citron",
+        nameAr: "تشيز كيك بالليمون",
+        price: 100,
+        category: "cheesecake",
+        catFr: "Cheesecake Entier",
+        catAr: "تشيز كيك كامل",
+        descFr: "Cheesecake entier sur base biscuitée, nappage citron frais et meringue légère.",
+        descAr: "تشيز كيك كامل بقاعدة بسكويت، صلصة الليمون الطازج وميرانغ خفيف.",
+        img: "cheescake%20lemon%20100dh.jpeg"
+      },
+      {
+        id: 5,
+        nameFr: "Cheesecake Lotus",
+        nameAr: "تشيز كيك لوتوس",
+        price: 120,
+        category: "cheesecake",
+        catFr: "Cheesecake Entier",
+        catAr: "تشيز كيك كامل",
+        descFr: "Cheesecake entier généreusement nappé de pâte et éclats de spéculoos Lotus.",
+        descAr: "تشيز كيك كامل مغطى بكريمة وبسكويت اللوتس المقرمش.",
+        img: "cheescake%20luts%20120dh.jpeg"
+      },
+      {
+        id: 6,
+        nameFr: "Cheesecake Pistache",
+        nameAr: "تشيز كيك بالبيسطاش",
+        price: 130,
+        category: "cheesecake",
+        catFr: "Cheesecake Entier",
+        catAr: "تشيز كيك كامل",
+        descFr: "Cheesecake entier au glaçage pistache crémeux et éclats de pistaches torréfiées.",
+        descAr: "تشيز كيك كامل بكريمة البيسطاش الغنية وحبات الفستق المحمص.",
+        img: "cheescake%20fostoq%20130dh.jpeg"
+      }
+    ];
+
+    let cart = {};
+
+    // Render products with local src and GitHub raw fallback for live preview
+    function renderProducts(filter = 'all') {
+      const grid = document.getElementById('product-grid');
+      const list = filter === 'all' ? products : products.filter(p => p.category === filter);
+
+      grid.innerHTML = list.map(p => `
+        <article class="card">
+          <div class="card-img-wrap">
+            <img
+              src="${p.img}"
+              alt="${p.nameFr} - ${p.nameAr}"
+              loading="lazy"
+              onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${RAW_BASE}${p.img}';}"
+            >
+            <span class="price-tag">
+              ${p.price} DH
+              <span class="ar">${p.price} درهم</span>
+            </span>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">
+              ${p.catFr}
+              <span class="ar">${p.catAr}</span>
+            </div>
+            <h3>
+              ${p.nameFr}
+              <span class="ar">${p.nameAr}</span>
+            </h3>
+            <p>
+              ${p.descFr}
+              <span class="ar">${p.descAr}</span>
+            </p>
+            <button class="add-btn" onclick="addToCart(${p.id})">
+              + Ajouter au panier
+              <span class="ar">أضف إلى السلة</span>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterMenu(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderProducts(cat);
+    }
+
+    function addToCart(id) {
+      cart[id] = (cart[id] || 0) + 1;
+      updateCartUI();
+    }
+
+    function changeQty(id, delta) {
+      cart[id] = (cart[id] || 0) + delta;
+      if (cart[id] <= 0) delete cart[id];
+      updateCartUI();
+      if (Object.keys(cart).length === 0) closeCart();
+    }
+
+    // Build the formatted WhatsApp order message
+    function buildWhatsAppMessage() {
+      const ids = Object.keys(cart);
+      if (!ids.length) return "";
+
+      let total = 0;
+      const lines = ["Salam Khalid, bghit ncommandi (السلام خالد، بغيت نكوموندي) :"];
+
+      ids.forEach(id => {
+        const p = products.find(x => x.id == id);
+        const qty = cart[id];
+        const sub = p.price * qty;
+        total += sub;
+        lines.push(`• ${qty}x ${p.nameFr} (${p.nameAr}) — ${sub} DH`);
+      });
+
+      lines.push(`\nTotal / المجموع : ${total} DH`);
+
+      const name = document.getElementById('customer-name').value.trim();
+      const spot = document.getElementById('spot-select').value;
+
+      if (name) {
+        lines.push(`Nom / الاسم : ${name}`);
+      }
+      if (spot !== "Non précisé") {
+        lines.push(`Lieu / المكان : ${spot}`);
+      }
+
+      return lines.join('\n');
+    }
+
+    function updateWhatsAppPreview() {
+      const msg = buildWhatsAppMessage();
+      const previewBox = document.getElementById('wa-preview-box');
+      const previewText = document.getElementById('wa-preview-text');
+      if (msg) {
+        previewBox.style.display = 'block';
+        previewText.textContent = msg;
+      } else {
+        previewBox.style.display = 'none';
+      }
+    }
+
+    function updateCartUI() {
+      let count = 0;
+      let total = 0;
+      const itemsHtml = Object.keys(cart).map(id => {
+        const p = products.find(x => x.id == id);
+        const qty = cart[id];
+        count += qty;
+        total += p.price * qty;
+        return `
+          <div class="cart-item">
+            <div>
+              <div class="cart-item-title">
+                ${p.nameFr}
+                <span class="ar">${p.nameAr}</span>
+              </div>
+              <div style="font-size:0.82rem; color:var(--muted); margin-top:2px;">
+                ${p.price} DH × ${qty} = <strong>${p.price * qty} DH</strong>
+              </div>
+            </div>
+            <div class="qty-controls">
+              <button class="qty-btn" onclick="changeQty(${p.id}, -1)" aria-label="Diminuer">-</button>
+              <span style="font-weight:700; min-width:18px; text-align:center;">${qty}</span>
+              <button class="qty-btn" onclick="changeQty(${p.id}, 1)" aria-label="Augmenter">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('cart-items').innerHTML = itemsHtml || '<p style="color:var(--muted);">Votre panier est vide. <span class="ar">السلة فارغة.</span></p>';
+      document.getElementById('cart-count').textContent = count;
+      document.getElementById('cart-total-bar').textContent = total + ' DH';
+      document.getElementById('cart-total-modal').textContent = total + ' DH';
+      document.getElementById('cart-bar').classList.toggle('show', count > 0);
+      updateWhatsAppPreview();
+    }
+
+    function openCart() {
+      updateWhatsAppPreview();
+      document.getElementById('cart-modal').classList.add('open');
+    }
+
+    function closeCart() {
+      document.getElementById('cart-modal').classList.remove('open');
+    }
+
+    function sendWhatsApp() {
+      const msg = buildWhatsAppMessage();
+      if (!msg) return;
+      const url = `https://wa.me/212719604023?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    }
+
+    // Initialize menu on load
+    renderProducts();
+  </script>
+</body>
+</html>
